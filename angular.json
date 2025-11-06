@@ -27,7 +27,22 @@
               {
                 "glob": "**/*",
                 "input": "public"
-              }
+              },
+              {
+                "glob": "**/*",
+                "input": "./node_modules/bootstrap-italia/dist/svg",
+                "output": "/design-angular-kit/dist/svg/"
+              },
+              {
+                "glob": "**/*",
+                "input": "./node_modules/design-angular-kit/assets/i18n",
+                "output": "locale/design-angular-kit"
+              },
+              {
+                "glob": "**/*",
+                "input": "./node_modules/@univpm/layout/assets/locale",
+                "output": "locale"
+            }
             ],
             "styles": [
               "src/styles.scss"
@@ -39,7 +54,7 @@
                 {
                   "type": "initial",
                   "maximumWarning": "500kB",
-                  "maximumError": "1MB"
+                  "maximumError": "10MB"
                 },
                 {
                   "type": "anyComponentStyle",
